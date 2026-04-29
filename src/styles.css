@@ -1,1 +1,17 @@
 /* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap');
+
+:root{
+    --primary-color:#6200ee;
+    --secondary-color:#011210;
+    --primary-background-color:#4dc67f;
+    --secondary-background-color:#A7C3C0;
+    --primary-text-color:#140404;
+    --secondary-text-color:#fff;
+
+}
+body{
+    background-color: var(--primary-background-color);
+    color: var(--primary-text-color);
+    font-family: "Playfair Display", serif;
+}
